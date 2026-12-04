@@ -1,0 +1,22 @@
+{
+  "name": "tidy-solana-wallet-cleanup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Tidy: see which tokens in a Solana wallet are worth keeping, which are junk, and how much SOL you get back by closing the accounts. CoinGecko data decides.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/index.mjs",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test test/*.test.js",
+    "record": "node --env-file-if-exists=.env scripts/record-sample.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "three": "^0.187.0"
+  }
+}

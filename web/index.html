@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Tidy - get SOL back from your wallet clutter</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2308120E'/%3E%3Cpath d='M9 21l9-9M13 22l9-9M17 23l6-6' stroke='%233DF5A7' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<header class="nav wrap">
+  <a class="brand" href="/" aria-label="Tidy home">
+    <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0E1A16" stroke="rgba(61,245,167,.35)"/><path d="M9 21l9-9M13 22l9-9M17 23l6-6" stroke="#3DF5A7" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span>Tidy</span>
+  </a>
+  <div class="nav-r"><span class="pill replay" id="modepill" hidden title="Recorded responses from real CoinGecko and Solana calls; nothing is fetched live">Replay of recorded data</span><span class="pill net"><i class="dot"></i>Solana mainnet</span><a class="pill" href="https://www.coingecko.com/en/api/?utm_source=tidy&amp;utm_medium=referral" target="_blank" rel="noopener">Powered by CoinGecko API</a></div>
+</header>
+
+<main class="wrap">
+  <div class="hero-row" id="landing"><section class="hero">
+    <h1>Your wallet is full of junk.<br><em>Get your SOL back.</em></h1>
+    <p class="lede">Every token account holds a small SOL deposit. Tidy finds the empty ones and the worthless tokens, checks each one against CoinGecko data, and hands you one plan to approve in Phantom.</p>
+  </section>
+    <div class="stage" aria-hidden="true"><canvas id="scene"></canvas></div></div>
+
+  <form id="f" class="find" autocomplete="off">
+    <label class="sr" for="address">Solana wallet address</label>
+    <div class="field">
+      <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="address" name="address" placeholder="Paste a Solana wallet address" spellcheck="false" required>
+      <label class="sr" for="currency">Currency</label>
+      <select id="currency" name="currency"><option value="usd">USD</option><option value="vnd">VND</option><option value="eur">EUR</option></select>
+      <button class="cta" type="submit">Scan wallet</button>
+    </div>
+    <p class="help"><button type="button" id="sample" class="link">Try a public wallet</button><span>Scanning is read-only. Nothing changes until you review and sign.</span></p>
+  </form>
+  <p id="msg" role="status" aria-live="polite"></p>
+
+  <ol id="steps" class="steps">
+    <li><b>01</b><div><h2>Paste an address</h2><p>No connection needed to look.</p></div></li>
+    <li><b>02</b><div><h2>See every token judged</h2><p>Keep, junk or lookalike, with the reason in plain words.</p></div></li>
+    <li><b>03</b><div><h2>Review, then approve</h2><p>Dry-run first. Deposits return to your wallet.</p></div></li>
+  </ol>
+
+  <section id="out" hidden></section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-t"></dialog>
+<footer class="wrap foot">
+  <span>Prices and values: <a href="https://www.coingecko.com/en/api/?utm_source=tidy&amp;utm_medium=referral" target="_blank" rel="noopener">Powered by CoinGecko API</a>. Estimates, not financial advice. Not affiliated with CoinGecko.</span>
+</footer>
+<script type="importmap">{"imports":{"three":"/vendor/three/three.module.js"}}</script>
+<script src="/vendor/web3.js"></script>
+<script type="module" src="/app.js"></script>
+<script type="module" src="/scene.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.devnet-wallet.json
+recordings/*.tmp
+
+.playwright-cli/
+.playwright-mcp/
+docs/review/
+tmp/
+
+artifacts/demo/raw.webm
+
+# internal planning notes, not for the public repo
+COMPETITION-RULES.md
+task_plan.md
+SUBMISSION-DRAFT.md
+artifacts/voice-me/
+artifacts/voice/
+artifacts/demo/tidy-demo.mp4
+artifacts/demo/offsets.json

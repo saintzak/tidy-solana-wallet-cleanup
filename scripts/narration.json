@@ -1,0 +1,12 @@
+{
+  "segments": [
+    { "id": "s1", "text": "Your Solana wallet fills up with airdropped junk. Every token account also locks a small S O L deposit. Tidy helps you get it back." },
+    { "id": "s2", "text": "I paste a public wallet. Tidy reads its token accounts from Solana, and asks CoinGecko what each token is really worth.", "spoken": "I paste a public wallet. Tidy reads its token accounts from Solana, and, uh, asks CoinGecko what each token is really worth." },
+    { "id": "s3", "text": "In seconds, it shows how much S O L comes back, and sorts every token into empty, junk, or real holdings." },
+    { "id": "s4", "text": "Empty accounts are safe to close. Closing them loses nothing, and the deposit returns to the wallet." },
+    { "id": "s5", "text": "Junk is different. Tokens with no market, or lookalikes pretending to be something famous, come with a reason. Nothing here is selected for you.", "spoken": "Junk is different. Tokens with no market, or lookalikes pretending to be something famous, um, come with a reason. Nothing here is selected for you." },
+    { "id": "s6", "text": "To burn a token, you pick it and type BURN. The review then lists every token that will be destroyed." },
+    { "id": "s7", "text": "Every figure comes from CoinGecko calls, listed here with the time and a response hash. This page replays recorded real data." },
+    { "id": "s8", "text": "Tidy only builds the plan. You approve it in Phantom. Sign nothing you have not reviewed." }
+  ]
+}
